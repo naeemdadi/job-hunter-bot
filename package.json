@@ -1,0 +1,28 @@
+{
+  "name": "job-hunter-bot",
+  "version": "1.0.0",
+  "description": "Autonomous AI Job Hunter and Radar with SQLite & Gemini 3.5 Screening",
+  "type": "module",
+  "scripts": {
+    "dashboard": "nodemon --watch src --watch scripts --watch candidate_profile.json -e ts,json,html --exec tsx scripts/start_dashboard.ts",
+    "dev": "npm run dashboard",
+    "sync": "tsx scripts/run_local_sync.ts",
+    "auto-apply": "tsx scripts/auto_apply_job.ts",
+    "start": "tsx scripts/start_dashboard.ts"
+  },
+  "keywords": [
+    "job-hunter",
+    "sqlite",
+    "gemini",
+    "automation"
+  ],
+  "author": "Naeem",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "tsx": "^4.23.12"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}

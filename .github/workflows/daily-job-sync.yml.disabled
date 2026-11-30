@@ -1,0 +1,31 @@
+name: Daily Job Discovery & Sync
+
+on:
+  schedule:
+    - cron: '30 2 * * *' # Runs daily at 2:30 AM UTC (8:00 AM IST)
+  workflow_dispatch: # Allows manual trigger from GitHub UI
+
+jobs:
+  sync-jobs:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm' # Optional, if you have a package-lock.json
+
+      - name: Install tsx globally
+        run: npm install -g tsx
+
+      - name: Run Job Sync Script
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CANDIDATE_SUMMARY: ${{ secrets.CANDIDATE_SUMMARY }}
+        run: tsx scripts/run_local_sync.ts

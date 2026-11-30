@@ -1,0 +1,34 @@
+{
+  "personal": {
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "fullName": "Jane Doe",
+    "email": "jane@example.com",
+    "phone": "+1 555 000 0000",
+    "country": "Country",
+    "city": "City",
+    "location": "City, Country (Remote)"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/your-handle",
+    "github": "https://github.com/your-handle",
+    "portfolio": "https://your-site.example",
+    "twitter": "",
+    "other": ""
+  },
+  "work": {
+    "currentCompany": "",
+    "currentTitle": "Software Engineer",
+    "yearsOfExperience": 5,
+    "noticePeriodDays": 30,
+    "workAuthorization": {
+      "india": false,
+      "remoteWorldwide": true,
+      "usCitizen": false,
+      "requireVisaSponsorship": false
+    },
+    "pronouns": "",
+    "gender": ""
+  },
+  "resumePath": "/absolute/path/to/Resume.pdf"
+}

@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Local SQLite job database
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Generated per-job application output (dossiers, tailored resumes, LaTeX build files)
+applications/
+
+# Personal candidate data (contact details, work authorization)
+candidate_profile.json
+candidate_summary.md
+
+# Vendored agent skills (installed locally, not project code)
+.agents/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
